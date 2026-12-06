@@ -1,0 +1,30 @@
+{
+  "name": "DC Turkey — Doğruluk mu Cesaret mi?",
+  "short_name": "DC Turkey",
+  "description": "Canlı odalı, Sorulu Mod ve Şişe Çevirme özellikli Doğruluk mu Cesaret mi parti oyunu.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1219",
+  "theme_color": "#0f1219",
+  "lang": "tr",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
