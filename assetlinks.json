@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.omercan351.twa",
+      "sha256_cert_fingerprints": [
+        "8C:BB:10:1C:09:1C:E2:5E:F4:E0:75:AF:8B:8E:58:BB:3A:6A:2D:5E:C5:9C:24:6B:A3:86:C0:3E:84:00:31:5C"
+      ]
+    }
+  }
+]
